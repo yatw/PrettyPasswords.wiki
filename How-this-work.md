@@ -10,8 +10,6 @@ As long as I keep a copy of this file, I can always import the data into other A
 
 Data is encrypted using [libsodium-jni](https://github.com/joshjdevl/libsodium-jni), which is a Java binding for the Nacl using the elliptic curve 25519 for authenticate encryption.
 
-There are 2 level of protection, first each tag is encrypted with its own tag password, then all the encrypted version of the tags are encrypted again with the master password. (3 level of protection if you device also has a password =.=)
-
 ## How to authentic user
 
 #### When user register
